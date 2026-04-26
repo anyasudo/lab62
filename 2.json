@@ -1,0 +1,20 @@
+[
+    {
+        "name": "Стальной щит",
+        "description": "Тяжёлый щит",
+        "defenseFactor": 0.8,
+        "defenseType": "Физическая"
+    },
+    {
+        "name": "",
+        "description": "Битый щит",
+        "defenseFactor": 1.5,
+        "defenseType": ""
+    },
+    {
+        "name": "Огненный щит",
+        "description": "Защита от огня",
+        "defenseFactor": 0.6,
+        "defenseType": "Огненная"
+    }
+]
